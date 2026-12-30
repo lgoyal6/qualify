@@ -1,0 +1,18 @@
+{
+  "protocol": "qualify-link/v1",
+  "exports": [
+    {
+      "network": "qualify",
+      "front_man": "qualify_assistant",
+      "aliases": [
+        "qualify",
+        "qualify_assistant"
+      ],
+      "url": "qualify"
+    }
+  ],
+  "imports": [],
+  "link_updates": {
+    "mode": "browser-local"
+  }
+}
