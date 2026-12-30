@@ -1,0 +1,2211 @@
+{
+ "fetched": "2026-12-22T20:26:35.371Z",
+ "trials": [
+  {
+   "id": "NCT07905001",
+   "title": "A Phase 1/1b Study of PRT13722 in Participants With Advanced HR+/HER2- Breast Cancer",
+   "sponsor": "Prelude Therapeutics Incorporated",
+   "status": "RECRUITING",
+   "posted": "2026-10-29",
+   "updated": "2026-12-21",
+   "contact": {
+    "name": "Study Contact (Please Do Not Disclose Personal Information)",
+    "role": "CONTACT",
+    "phone": "See Email",
+    "email": "clinicaltrials@preludetx.com"
+   },
+   "places": [
+    "Ocala, Florida",
+    "Tamarac, Florida",
+    "Maumee, Ohio",
+    "Philadelphia, Pennsylvania",
+    "Fairfax, Virginia"
+   ],
+   "condition": "breast_cancer",
+   "version": "4ba03ddd7193",
+   "sourceHash": "b9f7a38f67f8e91259145fbefe69a602d6628e57b1eab7f3bd5939c313e9d947",
+   "items": [
+    {
+     "id": "NCT07905001-1",
+     "kind": "inclusion",
+     "text": "Ages eligible: 18 years or older",
+     "rule": {
+      "var": "age",
+      "op": ">=",
+      "value": 18
+     }
+    },
+    {
+     "id": "NCT07905001-2",
+     "kind": "inclusion",
+     "text": "Willing and able to comply with all scheduled visits, treatment plan, laboratory tests, lifestyle considerations (including contraception requirements), and other study procedures.",
+     "rule": {
+      "var": "can_attend",
+      "op": "is",
+      "value": true
+     }
+    },
+    {
+     "id": "NCT07905001-3",
+     "kind": "inclusion",
+     "text": "histological or cytological diagnosis of locally advanced or metastatic HR-positive/HER2-negative breast cancer",
+     "rule": {
+      "all": [
+       {
+        "var": "bc",
+        "op": "is",
+        "value": true
+       },
+       {
+        "any": [
+         {
+          "var": "metastatic",
+          "op": "is",
+          "value": true
+         },
+         {
+          "var": "locally_advanced",
+          "op": "is",
+          "value": true
+         }
+        ]
+       },
+       {
+        "var": "hr_positive",
+        "op": "is",
+        "value": true
+       },
+       {
+        "not": {
+         "var": "her2_positive",
+         "op": "is",
+         "value": true
+        }
+       }
+      ]
+     }
+    },
+    {
+     "id": "NCT07905001-4",
+     "kind": "inclusion",
+     "text": "Disease progression following prior standard therapy and eligible for the assigned study cohort",
+     "rule": {
+      "all": [
+       {
+        "var": "progressed",
+        "op": "is",
+        "value": true
+       },
+       {
+        "var": "team",
+        "op": "is",
+        "value": true
+       }
+      ]
+     }
+    },
+    {
+     "id": "NCT07905001-5",
+     "kind": "inclusion",
+     "text": "Measurable or evaluable disease per RECIST v1.1",
+     "rule": null
+    },
+    {
+     "id": "NCT07905001-6",
+     "kind": "inclusion",
+     "text": "Willingness to provide tumor tissue for biomarker analyses",
+     "rule": {
+      "var": "tissue_ok",
+      "op": "is",
+      "value": true
+     }
+    },
+    {
+     "id": "NCT07905001-7",
+     "kind": "inclusion",
+     "text": "Eastern Cooperative Oncology Group performance status of 0-1",
+     "rule": {
+      "var": "ecog",
+      "op": "<=",
+      "value": 1
+     }
+    },
+    {
+     "id": "NCT07905001-8",
+     "kind": "inclusion",
+     "text": "Negative serum or urine pregnancy test and agree to use highly effective contraception or maintain true abstinence.",
+     "rule": {
+      "all": [
+       {
+        "not": {
+         "var": "pregnant",
+         "op": "is",
+         "value": true
+        }
+       },
+       {
+        "var": "contraception_ok",
+        "op": "is",
+        "value": true
+       }
+      ]
+     }
+    },
+    {
+     "id": "NCT07905001-9",
+     "kind": "inclusion",
+     "text": "Adequate organ function and bone marrow reserves (hematology, renal, and hepatic)",
+     "rule": null
+    },
+    {
+     "id": "NCT07905001-10",
+     "kind": "exclusion",
+     "text": "Untreated, symptomatic, or unstable brain metastases",
+     "rule": {
+      "var": "brain_mets_unstable",
+      "op": "is",
+      "value": true
+     }
+    },
+    {
+     "id": "NCT07905001-11",
+     "kind": "exclusion",
+     "text": "Symptomatic visceral disease at risk of imminent life-threatening complications",
+     "rule": null
+    },
+    {
+     "id": "NCT07905001-12",
+     "kind": "exclusion",
+     "text": "Uncontrolled infection or significant concurrent medical conditions",
+     "rule": {
+      "var": "serious_illness",
+      "op": "is",
+      "value": true
+     }
+    },
+    {
+     "id": "NCT07905001-13",
+     "kind": "exclusion",
+     "text": "Clinically significant cardiovascular disease or prolonged QT syndrome",
+     "rule": {
+      "var": "heart_disease",
+      "op": "is",
+      "value": true
+     }
+    },
+    {
+     "id": "NCT07905001-14",
+     "kind": "exclusion",
+     "text": "Pregnancy or breastfeeding",
+     "rule": {
+      "any": [
+       {
+        "var": "pregnant",
+        "op": "is",
+        "value": true
+       },
+       {
+        "var": "breastfeeding",
+        "op": "is",
+        "value": true
+       }
+      ]
+     }
+    },
+    {
+     "id": "NCT07905001-15",
+     "kind": "exclusion",
+     "text": "Prior treatment with a KAT6-targeting agent",
+     "rule": null
+    },
+    {
+     "id": "NCT07905001-16",
+     "kind": "exclusion",
+     "text": "Recent anticancer therapy, radiotherapy, or major surgery",
+     "rule": null
+    },
+    {
+     "id": "NCT07905001-17",
+     "kind": "exclusion",
+     "text": "Use of prohibited concomitant medications, including strong CYP3A4 inhibitors or inducers, proton pump inhibitors, P-gp inhibitors or inducers, and breast cancer resistance protein inhibitors",
+     "rule": null
+    },
+    {
+     "id": "NCT07905001-18",
+     "kind": "exclusion",
+     "text": "Participation in another interventional clinical study",
+     "rule": {
+      "var": "other_trial",
+      "op": "is",
+      "value": true
+     }
+    },
+    {
+     "id": "NCT07905001-19",
+     "kind": "exclusion",
+     "text": "Any condition that would interfere with study participation or evaluation of study results",
+     "rule": null
+    }
+   ]
+  },
+  {
+   "id": "NCT07965893",
+   "title": "Breast Oncology Strength and Stamina Program to Enhance Quality of Life in Metastatic Breast Disease",
+   "sponsor": "Renown Health",
+   "status": "RECRUITING",
+   "posted": "2026-12-01",
+   "updated": "2026-12-01",
+   "contact": {
+    "name": "Office of Clinical Research",
+    "role": "CONTACT",
+    "phone": "775-982-5050",
+    "email": "Renown-CRD@renown.org"
+   },
+   "places": [
+    "Reno, Nevada"
+   ],
+   "condition": "breast_cancer",
+   "version": "19a8c9a8c0da",
+   "sourceHash": "41522670e52e8ecd631980d41dc2878b453a8aca657de7f5fc50a9a3d7902308",
+   "items": [
+    {
+     "id": "NCT07965893-1",
+     "kind": "inclusion",
+     "text": "Ages eligible: 18 years or older",
+     "rule": {
+      "var": "age",
+      "op": ">=",
+      "value": 18
+     }
+    },
+    {
+     "id": "NCT07965893-2",
+     "kind": "inclusion",
+     "text": "Confirmed diagnosis of metastatic breast cancer",
+     "rule": {
+      "all": [
+       {
+        "var": "bc",
+        "op": "is",
+        "value": true
+       },
+       {
+        "var": "metastatic",
+        "op": "is",
+        "value": true
+       }
+      ]
+     }
+    },
+    {
+     "id": "NCT07965893-3",
+     "kind": "inclusion",
+     "text": "ECOG performance status of ≤2",
+     "rule": {
+      "var": "ecog",
+      "op": "<=",
+      "value": 2
+     }
+    },
+    {
+     "id": "NCT07965893-4",
+     "kind": "inclusion",
+     "text": "Physician medical clearance for participation",
+     "rule": {
+      "var": "doctor_clearance",
+      "op": "is",
+      "value": true
+     }
+    },
+    {
+     "id": "NCT07965893-5",
+     "kind": "exclusion",
+     "text": "Unstable bone metastases or lesions at high risk of fracture",
+     "rule": {
+      "var": "unstable_bone_mets",
+      "op": "is",
+      "value": true
+     }
+    },
+    {
+     "id": "NCT07965893-6",
+     "kind": "exclusion",
+     "text": "Uncontrolled cardiovascular or pulmonary disease limiting exercise capacity",
+     "rule": {
+      "var": "heart_lung_uncontrolled",
+      "op": "is",
+      "value": true
+     }
+    },
+    {
+     "id": "NCT07965893-7",
+     "kind": "exclusion",
+     "text": "Notable reduction in mobility or balance impairment precluding safe exercise",
+     "rule": {
+      "var": "mobility_limits",
+      "op": "is",
+      "value": true
+     }
+    }
+   ]
+  },
+  {
+   "id": "NCT07866430",
+   "title": "De-EscaLaTion of Aromatase Inhibitor Therapy: A Randomized Phase II Study of De-escalated Letrozole in Hormone Receptor-Positive Early Breast Cancer",
+   "sponsor": "Montefiore Medical Center",
+   "status": "RECRUITING",
+   "posted": "2026-10-08",
+   "updated": "2026-12-10",
+   "contact": {
+    "name": "Jesus Anampa, MD",
+    "role": "CONTACT",
+    "phone": "7184058505",
+    "email": "janampa@montefiore.org"
+   },
+   "places": [
+    "The Bronx, New York"
+   ],
+   "condition": "breast_cancer",
+   "version": "24e8cdacbdb5",
+   "sourceHash": "6fb69dfe6286a32fec10d81b8b3295425c5efcd0a4549d8c9956b2084e819058",
+   "items": [
+    {
+     "id": "NCT07866430-1",
+     "kind": "inclusion",
+     "text": "Ages eligible: 18 years or older, up to 59 years",
+     "rule": {
+      "all": [
+       {
+        "var": "age",
+        "op": ">=",
+        "value": 18
+       },
+       {
+        "var": "age",
+        "op": "<=",
+        "value": 59
+       }
+      ]
+     }
+    },
+    {
+     "id": "NCT07866430-2",
+     "kind": "inclusion",
+     "text": "Participants must have histologically confirmed breast cancer, clinical stage I-III as per the AJCC 8th edition (Anatomic Prognostic Staging).",
+     "rule": {
+      "all": [
+       {
+        "var": "bc",
+        "op": "is",
+        "value": true
+       },
+       {
+        "var": "stage",
+        "op": ">=",
+        "value": 1
+       },
+       {
+        "var": "stage",
+        "op": "<=",
+        "value": 3
+       }
+      ]
+     }
+    },
+    {
+     "id": "NCT07866430-3",
+     "kind": "inclusion",
+     "text": "Tumors must be estrogen receptor-positive (ER expression ≥ 10%) and HER2 negative (IHC 0-1+, or IHC 2+ with negative FISH). Tumors can be progesterone receptor positive or negative.",
+     "rule": {
+      "all": [
+       {
+        "var": "er_positive",
+        "op": "is",
+        "value": true
+       },
+       {
+        "not": {
+         "var": "her2_positive",
+         "op": "is",
+         "value": true
+        }
+       }
+      ]
+     }
+    },
+    {
+     "id": "NCT07866430-4",
+     "kind": "inclusion",
+     "text": "Participants must be planned to undergo surgery upfront.",
+     "rule": {
+      "var": "surgery_first",
+      "op": "is",
+      "value": true
+     }
+    },
+    {
+     "id": "NCT07866430-5",
+     "kind": "inclusion",
+     "text": "Age ≥18 years.",
+     "rule": {
+      "var": "age",
+      "op": ">=",
+      "value": 18
+     }
+    },
+    {
+     "id": "NCT07866430-6",
+     "kind": "inclusion",
+     "text": "Participants must be postmenopausal female.",
+     "rule": {
+      "all": [
+       {
+        "var": "postmenopausal",
+        "op": "is",
+        "value": true
+       },
+       {
+        "var": "female",
+        "op": "is",
+        "value": true
+       }
+      ]
+     }
+    },
+    {
+     "id": "NCT07866430-7",
+     "kind": "inclusion",
+     "text": "ECOG performance status ≤2 (Karnofsky ≥60%, see Appendix A).",
+     "rule": {
+      "var": "ecog",
+      "op": "<=",
+      "value": 2
+     }
+    },
+    {
+     "id": "NCT07866430-8",
+     "kind": "inclusion",
+     "text": "absolute neutrophil count ≥1,000/mcL platelets ≥100,000/mcL total bilirubin ≤ institutional upper limit of normal (ULN) AST(SGOT)/ALT(SGPT) ≤3 × institutional ULN creatinine ≤ institutional ULN",
+     "rule": null
+    },
+    {
+     "id": "NCT07866430-9",
+     "kind": "inclusion",
+     "text": "Participants with a prior or concurrent malignancy whose natural history or treatment does not have the potential to interfere with the safety or efficacy assessment of the investigational regimen are eligible for this trial.",
+     "rule": null
+    },
+    {
+     "id": "NCT07866430-10",
+     "kind": "inclusion",
+     "text": "Ability to understand and the willingness to sign a written informed consent document. Legally authorized representatives may sign and give informed consent on behalf of study participants.",
+     "rule": null
+    },
+    {
+     "id": "NCT07866430-11",
+     "kind": "inclusion",
+     "text": "Participants must not have received prior therapy for current breast cancer.",
+     "rule": {
+      "not": {
+       "var": "bc_treated",
+       "op": "is",
+       "value": true
+      }
+     }
+    },
+    {
+     "id": "NCT07866430-12",
+     "kind": "exclusion",
+     "text": "Participants who are candidates for neoadjuvant therapy.",
+     "rule": null
+    },
+    {
+     "id": "NCT07866430-13",
+     "kind": "exclusion",
+     "text": "Participants who are receiving any other investigation agents.",
+     "rule": {
+      "var": "other_trial",
+      "op": "is",
+      "value": true
+     }
+    },
+    {
+     "id": "NCT07866430-14",
+     "kind": "exclusion",
+     "text": "History of allergic reactions attributed to compounds of similar chemical or biologic composition to letrozole.",
+     "rule": {
+      "var": "letrozole_allergy",
+      "op": "is",
+      "value": true
+     }
+    },
+    {
+     "id": "NCT07866430-15",
+     "kind": "exclusion",
+     "text": "Participants with uncontrolled intercurrent illness or any other significant condition(s) that would make participation in this protocol unreasonably hazardous.",
+     "rule": {
+      "var": "serious_illness",
+      "op": "is",
+      "value": true
+     }
+    },
+    {
+     "id": "NCT07866430-16",
+     "kind": "exclusion",
+     "text": "Male participants at birth",
+     "rule": {
+      "not": {
+       "var": "female",
+       "op": "is",
+       "value": true
+      }
+     }
+    },
+    {
+     "id": "NCT07866430-17",
+     "kind": "exclusion",
+     "text": "History of severe osteoporosis (T score < -4 either spine or hip), or presence of vertebral fracture.",
+     "rule": {
+      "var": "severe_osteoporosis",
+      "op": "is",
+      "value": true
+     }
+    }
+   ]
+  },
+  {
+   "id": "NCT07776613",
+   "title": "A Study of Romosozumab in People With Breast Cancer and Osteoporosis",
+   "sponsor": "Memorial Sloan Kettering Cancer Center",
+   "status": "RECRUITING",
+   "posted": "2026-08-20",
+   "updated": "2026-08-20",
+   "contact": {
+    "name": "Monica Fornier, MD",
+    "role": "CONTACT",
+    "phone": "646-888-5240",
+    "email": "fornierm@mskcc.org"
+   },
+   "places": [
+    "Basking Ridge, New Jersey",
+    "Middletown, New Jersey",
+    "Montvale, New Jersey",
+    "Commack, New York",
+    "Harrison, New York",
+    "New York, New York",
+    "Uniondale, New York"
+   ],
+   "condition": "breast_cancer",
+   "version": "db3d97c3ed83",
+   "sourceHash": "2cd0e8169026afacc447ee027dce4cf0f3cb87c6cf7203ce0145bf5c0966e14c",
+   "items": [
+    {
+     "id": "NCT07776613-1",
+     "kind": "inclusion",
+     "text": "Ages eligible: 18 years or older",
+     "rule": {
+      "var": "age",
+      "op": ">=",
+      "value": 18
+     }
+    },
+    {
+     "id": "NCT07776613-2",
+     "kind": "inclusion",
+     "text": "≥18 years of age at the time of giving informed consent;",
+     "rule": {
+      "var": "age",
+      "op": ">=",
+      "value": 18
+     }
+    },
+    {
+     "id": "NCT07776613-3",
+     "kind": "inclusion",
+     "text": "Patients diagnosed with hormone-receptor positive (ER/PR >1%) metastatic breast cancer to bones on any endocrine therapy with or without targeted therapy (i.e. CDK 4/6 inhibitors, PI3K inhibitors, anti-HER2-therapy);",
+     "rule": {
+      "all": [
+       {
+        "var": "bc",
+        "op": "is",
+        "value": true
+       },
+       {
+        "var": "metastatic",
+        "op": "is",
+        "value": true
+       },
+       {
+        "var": "bone_mets",
+        "op": "is",
+        "value": true
+       },
+       {
+        "var": "hr_positive",
+        "op": "is",
+        "value": true
+       },
+       {
+        "var": "endocrine_therapy",
+        "op": "is",
+        "value": true
+       }
+      ]
+     }
+    },
+    {
+     "id": "NCT07776613-4",
+     "kind": "inclusion",
+     "text": "osteoporosis on dual X-ray absorptiometry (DXA) scan; or history of fragility fracture of the spine or hip; or of morphometric spine fracture;",
+     "rule": {
+      "var": "osteoporosis",
+      "op": "is",
+      "value": true
+     }
+    },
+    {
+     "id": "NCT07776613-5",
+     "kind": "exclusion",
+     "text": "Prior therapy with a bone-modifying agent (intraveous bisphosphonates or subcutaneous denosumab) for metastatic bone disease;",
+     "rule": {
+      "var": "bone_drug",
+      "op": "is",
+      "value": true
+     }
+    },
+    {
+     "id": "NCT07776613-6",
+     "kind": "exclusion",
+     "text": "(OH) vitamin D levels < 20 ng/mL; Vitamin D repletion will be permitted and subjects will be be rescreened once 25 (OH) vitamin D level ³ 20 ng/mL;",
+     "rule": null
+    },
+    {
+     "id": "NCT07776613-7",
+     "kind": "exclusion",
+     "text": "History of myocardial infarction or stroke within the preceding year;",
+     "rule": {
+      "var": "mi_stroke_1y",
+      "op": "is",
+      "value": true
+     }
+    },
+    {
+     "id": "NCT07776613-8",
+     "kind": "exclusion",
+     "text": "Current hyper- or hypocalcemia, defined as albumin-adjusted serum calcium outside the normal range per institutional standard (<8.5 or >10.5 mg/dL); Calcium repletion will be permitted and subjects will be be rescreened once values are within the institutional standard.",
+     "rule": null
+    },
+    {
+     "id": "NCT07776613-9",
+     "kind": "exclusion",
+     "text": "History of non-healed dental or oral surgery;",
+     "rule": {
+      "var": "dental_unhealed",
+      "op": "is",
+      "value": true
+     }
+    },
+    {
+     "id": "NCT07776613-10",
+     "kind": "exclusion",
+     "text": "History of osteonecrosis of the jaw",
+     "rule": {
+      "var": "onj",
+      "op": "is",
+      "value": true
+     }
+    }
+   ]
+  },
+  {
+   "id": "NCT07768436",
+   "title": "A Study of Cyclophosphamide, Methotrexate, Fluorouracil (CMF) for People With Breast Cancer",
+   "sponsor": "Memorial Sloan Kettering Cancer Center",
+   "status": "RECRUITING",
+   "posted": "2026-08-17",
+   "updated": "2026-08-17",
+   "contact": {
+    "name": "Pamela Drullinsky, MD",
+    "role": "CONTACT",
+    "phone": "516-559-1521",
+    "email": "drullinp@MSKCC.ORG"
+   },
+   "places": [
+    "Basking Ridge, New Jersey",
+    "Middletown, New Jersey",
+    "Montvale, New Jersey",
+    "Commack, New York",
+    "Harrison, New York",
+    "New York, New York",
+    "Uniondale, New York"
+   ],
+   "condition": "breast_cancer",
+   "version": "8a40c9a819ac",
+   "sourceHash": "2bf8f95a99a29bf5981e4c0352fe9087b16ce168856daa94922f4834ee63aa2b",
+   "items": [
+    {
+     "id": "NCT07768436-1",
+     "kind": "inclusion",
+     "text": "Ages eligible: 70 years or older",
+     "rule": {
+      "var": "age",
+      "op": ">=",
+      "value": 70
+     }
+    },
+    {
+     "id": "NCT07768436-2",
+     "kind": "inclusion",
+     "text": "Patients must have histologically confirmed adenocarcinoma of the breast confirmed at MSK. The patient must have had diagnostic biopsy or completion of primary surgical management, within 3 months of enrollment. Results of HER-2/neu, estrogen receptor, and progesterone receptor are required for study entry.",
+     "rule": {
+      "all": [
+       {
+        "var": "bc",
+        "op": "is",
+        "value": true
+       },
+       {
+        "var": "recent_dx_3mo",
+        "op": "is",
+        "value": true
+       },
+       {
+        "var": "team",
+        "op": "is",
+        "value": true
+       }
+      ]
+     }
+    },
+    {
+     "id": "NCT07768436-3",
+     "kind": "inclusion",
+     "text": "Patients must be ≥ 70 years of age.",
+     "rule": {
+      "var": "age",
+      "op": ">=",
+      "value": 70
+     }
+    },
+    {
+     "id": "NCT07768436-4",
+     "kind": "inclusion",
+     "text": "Patients must have ECOG performance status >2 (Karnofsky score of ≥ 60%).",
+     "rule": null
+    },
+    {
+     "id": "NCT07768436-5",
+     "kind": "inclusion",
+     "text": "Adjuvant/neoadjuvant chemotherapy decision to treat based on the discretion of investigator",
+     "rule": null
+    },
+    {
+     "id": "NCT07768436-6",
+     "kind": "inclusion",
+     "text": "Cohort 2 only: Patients have triple negative (ER- (10%) PR-Her 2 Neu -) in the neoadjuvant setting",
+     "rule": null
+    },
+    {
+     "id": "NCT07768436-7",
+     "kind": "inclusion",
+     "text": "Cohort 2 only: Patients have received at least 1 dose of carboplatin/paclitaxel +/- pembrolizumab in the neoadjuvant setting",
+     "rule": null
+    },
+    {
+     "id": "NCT07768436-8",
+     "kind": "inclusion",
+     "text": "Required Organ Function",
+     "rule": null
+    },
+    {
+     "id": "NCT07768436-9",
+     "kind": "inclusion",
+     "text": "Absolute neutrophil count (ANC) ≥ 1,500 cells/mm3",
+     "rule": null
+    },
+    {
+     "id": "NCT07768436-10",
+     "kind": "inclusion",
+     "text": "Platelets ≥ 100,000 cells/mm3",
+     "rule": null
+    },
+    {
+     "id": "NCT07768436-11",
+     "kind": "inclusion",
+     "text": "Total bilirubin ≤ 1.5 x institutional upper limit of normal (ULN) (patients with known Gilbert's disease who have bilirubin level ≤ 3 x institutional ULN may be enrolled)",
+     "rule": null
+    },
+    {
+     "id": "NCT07768436-12",
+     "kind": "inclusion",
+     "text": "AST and ALT ≤3 x institutional ULN",
+     "rule": null
+    },
+    {
+     "id": "NCT07768436-13",
+     "kind": "inclusion",
+     "text": "* Patients or their Legally Authorized Representative must give written, informed consent indicating their understanding and willingness to participate in the study.",
+     "rule": null
+    },
+    {
+     "id": "NCT07768436-14",
+     "kind": "exclusion",
+     "text": "Stage IV breast cancer",
+     "rule": {
+      "var": "stage",
+      "op": ">=",
+      "value": 4
+     }
+    },
+    {
+     "id": "NCT07768436-15",
+     "kind": "exclusion",
+     "text": "CARG score- high Frail 4 or more as assessed by CAIT",
+     "rule": null
+    },
+    {
+     "id": "NCT07768436-16",
+     "kind": "exclusion",
+     "text": "Her 2 Neu positive 3+/amplified breast cancer",
+     "rule": {
+      "var": "her2_positive",
+      "op": "is",
+      "value": true
+     }
+    },
+    {
+     "id": "NCT07768436-17",
+     "kind": "exclusion",
+     "text": "No prior chemotherapy within 1 year of study enrollment",
+     "rule": null
+    },
+    {
+     "id": "NCT07768436-18",
+     "kind": "exclusion",
+     "text": "Cohort 2 only: patients may not receive pembrolizumab during dd CMF treatment",
+     "rule": null
+    }
+   ]
+  },
+  {
+   "id": "NCT07737951",
+   "title": "Tai Chi for Reducing Aromatase Inhibitor-Induced Arthralgia",
+   "sponsor": "Thomas Jefferson University",
+   "status": "RECRUITING",
+   "posted": "2026-07-30",
+   "updated": "2026-12-07",
+   "contact": {
+    "name": "Kuang-Yi Wen, PhD",
+    "role": "CONTACT",
+    "phone": "215-503-4623",
+    "email": "Kuang-Yi.Wen@Jefferson.edu"
+   },
+   "places": [
+    "Philadelphia, Pennsylvania"
+   ],
+   "condition": "breast_cancer",
+   "version": "0b6c8835196e",
+   "sourceHash": "bd68b609b37041ee606b0ee428c760f323051a03331be4d8c8b59aeaff8bcea2",
+   "items": [
+    {
+     "id": "NCT07737951-1",
+     "kind": "inclusion",
+     "text": "Ages eligible: 18 years or older",
+     "rule": {
+      "var": "age",
+      "op": ">=",
+      "value": 18
+     }
+    },
+    {
+     "id": "NCT07737951-2",
+     "kind": "inclusion",
+     "text": "Age ≥18 years",
+     "rule": {
+      "var": "age",
+      "op": ">=",
+      "value": 18
+     }
+    },
+    {
+     "id": "NCT07737951-3",
+     "kind": "inclusion",
+     "text": "Diagnosis of stage I-III hormone receptor-positive breast cancer",
+     "rule": {
+      "all": [
+       {
+        "var": "bc",
+        "op": "is",
+        "value": true
+       },
+       {
+        "var": "stage",
+        "op": ">=",
+        "value": 1
+       },
+       {
+        "var": "stage",
+        "op": "<=",
+        "value": 3
+       },
+       {
+        "var": "hr_positive",
+        "op": "is",
+        "value": true
+       }
+      ]
+     }
+    },
+    {
+     "id": "NCT07737951-4",
+     "kind": "inclusion",
+     "text": "Postmenopausal",
+     "rule": {
+      "var": "postmenopausal",
+      "op": "is",
+      "value": true
+     }
+    },
+    {
+     "id": "NCT07737951-5",
+     "kind": "inclusion",
+     "text": "Currently receiving an aromatase inhibitor (anastrozole, letrozole, or exemestane) or within 5 years of initiation",
+     "rule": {
+      "var": "on_ai",
+      "op": "is",
+      "value": true
+     }
+    },
+    {
+     "id": "NCT07737951-6",
+     "kind": "inclusion",
+     "text": "Report joint pain that started or worsened after initiation of AI therapy",
+     "rule": {
+      "var": "ai_joint_pain",
+      "op": "is",
+      "value": true
+     }
+    },
+    {
+     "id": "NCT07737951-7",
+     "kind": "inclusion",
+     "text": "Report worst pain in the past week ≥3 on the BPI (0-10 scale)",
+     "rule": {
+      "var": "joint_pain_score",
+      "op": ">=",
+      "value": 3
+     }
+    },
+    {
+     "id": "NCT07737951-8",
+     "kind": "inclusion",
+     "text": "Able to complete study procedures in English",
+     "rule": {
+      "var": "english",
+      "op": "is",
+      "value": true
+     }
+    },
+    {
+     "id": "NCT07737951-9",
+     "kind": "inclusion",
+     "text": "Willing to be randomized to an intervention or attention control group and adhere to study procedures",
+     "rule": {
+      "var": "can_attend",
+      "op": "is",
+      "value": true
+     }
+    },
+    {
+     "id": "NCT07737951-10",
+     "kind": "exclusion",
+     "text": "Undergoing active cancer treatment (excluding endocrine therapy)",
+     "rule": {
+      "var": "chemo_radiation_now",
+      "op": "is",
+      "value": true
+     }
+    },
+    {
+     "id": "NCT07737951-11",
+     "kind": "exclusion",
+     "text": "Uncontrolled cardiac or pulmonary disease that would limit safe participation",
+     "rule": {
+      "var": "heart_lung_uncontrolled",
+      "op": "is",
+      "value": true
+     }
+    },
+    {
+     "id": "NCT07737951-12",
+     "kind": "exclusion",
+     "text": "Currently engaged in regular structured moderate- or vigorous-intensity exercise (e.g., brisk walking, jogging/running, cycling, swimming, aerobic classes, or resistance training) totaling ≥150 minutes per week over the past 3 months",
+     "rule": {
+      "var": "exercise_minutes",
+      "op": ">=",
+      "value": 150
+     }
+    },
+    {
+     "id": "NCT07737951-13",
+     "kind": "exclusion",
+     "text": "Currently participating in Tai Chi, yoga, Pilates, or other structured mind-body practice ≥2 times per week over the past 3 months",
+     "rule": {
+      "var": "mind_body_2x",
+      "op": "is",
+      "value": true
+     }
+    },
+    {
+     "id": "NCT07737951-14",
+     "kind": "exclusion",
+     "text": "Joint pain due to inflammatory arthritic conditions",
+     "rule": {
+      "var": "inflammatory_arthritis",
+      "op": "is",
+      "value": true
+     }
+    },
+    {
+     "id": "NCT07737951-15",
+     "kind": "exclusion",
+     "text": "Recent surgery or joint injection within the past 4-6 weeks",
+     "rule": {
+      "var": "recent_surgery_6w",
+      "op": "is",
+      "value": true
+     }
+    },
+    {
+     "id": "NCT07737951-16",
+     "kind": "exclusion",
+     "text": "Initiation or dose change of corticosteroids or opioids within the past 4 weeks",
+     "rule": {
+      "var": "steroid_opioid_change",
+      "op": "is",
+      "value": true
+     }
+    },
+    {
+     "id": "NCT07737951-17",
+     "kind": "exclusion",
+     "text": "Planned discontinuation of AI therapy within the next 6 months",
+     "rule": {
+      "var": "stopping_ai",
+      "op": "is",
+      "value": true
+     }
+    },
+    {
+     "id": "NCT07737951-18",
+     "kind": "exclusion",
+     "text": "This study is limited to women with breast cancer, as <1% of cases occur in men and data on AIIA in male patients are limited",
+     "rule": {
+      "not": {
+       "var": "female",
+       "op": "is",
+       "value": true
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "NCT07869355",
+   "title": "BRE-13: Mediterranean Diet",
+   "sponsor": "University of Illinois Chicago",
+   "status": "RECRUITING",
+   "posted": "2026-10-09",
+   "updated": "2026-11-16",
+   "contact": {
+    "name": "Lisa Marie Tussing-Humphreys, Ph.D.",
+    "role": "CONTACT",
+    "phone": "312 355 5521",
+    "email": "tussing@uic.edu"
+   },
+   "places": [
+    "Chicago, Illinois"
+   ],
+   "condition": "breast_cancer",
+   "version": "6c7d080d8468",
+   "sourceHash": "565d9c43a94875427c8ea24170d9155cbdc41df724ab07557957e854dc7a24a1",
+   "items": [
+    {
+     "id": "NCT07869355-1",
+     "kind": "inclusion",
+     "text": "Ages eligible: 18 years or older, up to 80 years",
+     "rule": {
+      "all": [
+       {
+        "var": "age",
+        "op": ">=",
+        "value": 18
+       },
+       {
+        "var": "age",
+        "op": "<=",
+        "value": 80
+       }
+      ]
+     }
+    },
+    {
+     "id": "NCT07869355-2",
+     "kind": "inclusion",
+     "text": "Age ≥ 18 years;",
+     "rule": {
+      "var": "age",
+      "op": ">=",
+      "value": 18
+     }
+    },
+    {
+     "id": "NCT07869355-3",
+     "kind": "inclusion",
+     "text": "Newly diagnosed stage I-III luminal breast cancer",
+     "rule": {
+      "all": [
+       {
+        "var": "bc",
+        "op": "is",
+        "value": true
+       },
+       {
+        "var": "new_dx",
+        "op": "is",
+        "value": true
+       },
+       {
+        "var": "stage",
+        "op": ">=",
+        "value": 1
+       },
+       {
+        "var": "stage",
+        "op": "<=",
+        "value": 3
+       },
+       {
+        "var": "hr_positive",
+        "op": "is",
+        "value": true
+       }
+      ]
+     }
+    },
+    {
+     "id": "NCT07869355-4",
+     "kind": "inclusion",
+     "text": "Planned surgical resection at UI Health",
+     "rule": {
+      "var": "ui_health_surgery",
+      "op": "is",
+      "value": true
+     }
+    },
+    {
+     "id": "NCT07869355-5",
+     "kind": "inclusion",
+     "text": "Ability to speak, read, write, and understand English",
+     "rule": {
+      "var": "english",
+      "op": "is",
+      "value": true
+     }
+    },
+    {
+     "id": "NCT07869355-6",
+     "kind": "inclusion",
+     "text": "A Mediterranean Eating Pattern for Americans (MEPA-III) score <13 indicating that they do not currently follow a MedDiet;",
+     "rule": null
+    },
+    {
+     "id": "NCT07869355-7",
+     "kind": "inclusion",
+     "text": "ECOG performance status of 0 or 1.",
+     "rule": {
+      "var": "ecog",
+      "op": "<=",
+      "value": 1
+     }
+    },
+    {
+     "id": "NCT07869355-8",
+     "kind": "exclusion",
+     "text": "Currently following a MedDiet, vegan diet, or dietary restrictions (e.g., religious, food intolerance/allergy) that preclude adoption of a MedDiet;",
+     "rule": {
+      "var": "restricted_diet",
+      "op": "is",
+      "value": true
+     }
+    },
+    {
+     "id": "NCT07869355-9",
+     "kind": "exclusion",
+     "text": "Lack of access to a space to safely store and reheat foods items;",
+     "rule": {
+      "not": {
+       "var": "food_storage",
+       "op": "is",
+       "value": true
+      }
+     }
+    },
+    {
+     "id": "NCT07869355-10",
+     "kind": "exclusion",
+     "text": "Living in facility that provides meals;",
+     "rule": {
+      "var": "meals_provided",
+      "op": "is",
+      "value": true
+     }
+    },
+    {
+     "id": "NCT07869355-11",
+     "kind": "exclusion",
+     "text": "Chronic CKD stage 3+ or currently receiving dialysis treatment;",
+     "rule": {
+      "var": "kidney_disease",
+      "op": "is",
+      "value": true
+     }
+    },
+    {
+     "id": "NCT07869355-12",
+     "kind": "exclusion",
+     "text": "History of GI surgery involving removal of part of the stomach or intestines;",
+     "rule": {
+      "var": "gi_surgery",
+      "op": "is",
+      "value": true
+     }
+    },
+    {
+     "id": "NCT07869355-13",
+     "kind": "exclusion",
+     "text": "Type 1 or Type 2 diabetes;",
+     "rule": {
+      "var": "diabetes",
+      "op": "is",
+      "value": true
+     }
+    },
+    {
+     "id": "NCT07869355-14",
+     "kind": "exclusion",
+     "text": "Autoimmune or Inflammatory disease or immunocompromised; and",
+     "rule": {
+      "var": "autoimmune",
+      "op": "is",
+      "value": true
+     }
+    },
+    {
+     "id": "NCT07869355-15",
+     "kind": "exclusion",
+     "text": "Cachexia.",
+     "rule": null
+    },
+    {
+     "id": "NCT07869355-16",
+     "kind": "exclusion",
+     "text": "We will not exclude other neoadjuvant treatments. Adults unable to consent Individuals who are not yet adults (infants, children, teenagers) Pregnant or breastfeeding women Prisoners",
+     "rule": {
+      "any": [
+       {
+        "var": "pregnant",
+        "op": "is",
+        "value": true
+       },
+       {
+        "var": "breastfeeding",
+        "op": "is",
+        "value": true
+       },
+       {
+        "var": "team",
+        "op": "is",
+        "value": true
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "NCT07866066",
+   "title": "Maridebart Cafraglutide Versus Semaglutide in Participants With Type 2 Diabetes",
+   "sponsor": "Amgen",
+   "status": "RECRUITING",
+   "posted": "2026-10-08",
+   "updated": "2026-11-05",
+   "contact": {
+    "name": "Amgen Call Center",
+    "role": "CONTACT",
+    "phone": "866-572-6436",
+    "email": "medinfo@amgen.com"
+   },
+   "places": [
+    "San Diego, California",
+    "Miami, Florida",
+    "Miami Lakes, Florida",
+    "Pompano Beach, Florida",
+    "Winter Park, Florida",
+    "Arlington, Virginia",
+    "Redmond, Washington"
+   ],
+   "condition": "type_2_diabetes",
+   "version": "5099d6fa7cb7",
+   "sourceHash": "dffcbb0cfa3e52da6add68050410ec777de68b98eda5eebfee8e39038d7a53a9",
+   "items": [
+    {
+     "id": "NCT07866066-1",
+     "kind": "inclusion",
+     "text": "Ages eligible: 18 years or older",
+     "rule": {
+      "var": "age",
+      "op": ">=",
+      "value": 18
+     }
+    },
+    {
+     "id": "NCT07866066-2",
+     "kind": "inclusion",
+     "text": "HbA1c of ≥ 7.5% (58.0 millimoles per mole (mmol/mol)) and ≤ 10.5% (91.0 mmol/mol) at screening.",
+     "rule": {
+      "all": [
+       {
+        "var": "a1c",
+        "op": ">=",
+        "value": 7.5
+       },
+       {
+        "var": "a1c",
+        "op": "<=",
+        "value": 10.5
+       }
+      ]
+     }
+    },
+    {
+     "id": "NCT07866066-3",
+     "kind": "inclusion",
+     "text": "Treatment of Type 2 diabetes (T2D) with metformin (≥ 1500 milligrams per day (mg/day), or maximum tolerated dose as per investigator judgment) with or without an sodium-glucose cotransporter-2 (SGLT-2) inhibitor on a stable total daily dose for at least 90 days prior to randomization.",
+     "rule": {
+      "all": [
+       {
+        "var": "t2d",
+        "op": "is",
+        "value": true
+       },
+       {
+        "var": "metformin_stable_90d",
+        "op": "is",
+        "value": true
+       },
+       {
+        "not": {
+         "var": "other_diabetes_drug",
+         "op": "is",
+         "value": true
+        }
+       },
+       {
+        "var": "team",
+        "op": "is",
+        "value": true
+       }
+      ]
+     }
+    },
+    {
+     "id": "NCT07866066-4",
+     "kind": "inclusion",
+     "text": "Body mass index (BMI) ≥ 25 kilograms per meter squared (kg/m^2) at screening.",
+     "rule": {
+      "var": "bmi",
+      "op": ">=",
+      "value": 25
+     }
+    },
+    {
+     "id": "NCT07866066-5",
+     "kind": "exclusion",
+     "text": "Type 1 diabetes mellitus (T1DM), history of ketoacidosis or hyperosmolar state/coma, or any other type of diabetes mellitus except T2D or past history of gestational diabetes.",
+     "rule": {
+      "any": [
+       {
+        "var": "t1d",
+        "op": "is",
+        "value": true
+       },
+       {
+        "var": "dka",
+        "op": "is",
+        "value": true
+       }
+      ]
+     }
+    },
+    {
+     "id": "NCT07866066-6",
+     "kind": "exclusion",
+     "text": "Participants who are currently receiving or planning to receive treatment for diabetic retinopathy and/or macular edema.",
+     "rule": {
+      "all": [
+       {
+        "var": "retinopathy",
+        "op": "is",
+        "value": true
+       },
+       {
+        "var": "team",
+        "op": "is",
+        "value": true
+       }
+      ]
+     }
+    },
+    {
+     "id": "NCT07866066-7",
+     "kind": "exclusion",
+     "text": "Participants who have a diagnosis of proliferative diabetic retinopathy, diabetic maculopathy, or severe non-proliferative diabetic retinopathy.",
+     "rule": {
+      "all": [
+       {
+        "var": "retinopathy",
+        "op": "is",
+        "value": true
+       },
+       {
+        "var": "team",
+        "op": "is",
+        "value": true
+       }
+      ]
+     }
+    },
+    {
+     "id": "NCT07866066-8",
+     "kind": "exclusion",
+     "text": "One or more episode of severe hypoglycemia (Level 3 hypoglycemia) within 180 days before screening, as defined by the occurrence of neuroglycopenic symptoms requiring the assistance of another person for recovery.",
+     "rule": {
+      "var": "severe_hypo_6mo",
+      "op": "is",
+      "value": true
+     }
+    },
+    {
+     "id": "NCT07866066-9",
+     "kind": "exclusion",
+     "text": "History of hypoglycemia unawareness or poor recognition of hypoglycemic symptoms.",
+     "rule": {
+      "var": "hypo_unaware",
+      "op": "is",
+      "value": true
+     }
+    },
+    {
+     "id": "NCT07866066-10",
+     "kind": "exclusion",
+     "text": "Self-reported change in body weight > 5% within 90 days before screening. Participants must also agree to not initiate an intensive diet or exercise program during the trial with the intent of reducing body weight, other than the lifestyle and/or dietary measures for diabetes treatment.",
+     "rule": {
+      "var": "weight_change_90d",
+      "op": "is",
+      "value": true
+     }
+    },
+    {
+     "id": "NCT07866066-11",
+     "kind": "exclusion",
+     "text": "Previous or planned (during the trial) surgical, endoscopic, or device-based treatment for obesity. The following are allowed:",
+     "rule": {
+      "all": [
+       {
+        "var": "obesity_procedure",
+        "op": "is",
+        "value": true
+       },
+       {
+        "var": "team",
+        "op": "is",
+        "value": true
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "NCT07900633",
+   "title": "A Study of Eloralintide (LY3841136) in Participants With Obesity or Overweight, Type 2 Diabetes, and Increased Cardiovascular Risk",
+   "sponsor": "Eli Lilly and Company",
+   "status": "RECRUITING",
+   "posted": "2026-10-28",
+   "updated": "2026-12-14",
+   "contact": {
+    "name": "Trial questions or participation questions: 1-877-CTLILLY (1-877-285-4559) or",
+    "role": "CONTACT",
+    "phone": "317-615-4559",
+    "email": "LillyTrials@Lilly.com"
+   },
+   "places": [
+    "Birmingham, Alabama",
+    "Huntsville, Alabama",
+    "Apache Junction, Arizona",
+    "Gilbert, Arizona",
+    "Phoenix, Arizona",
+    "Sun City, Arizona",
+    "Covina, California",
+    "Escondido, California",
+    "Lancaster, California",
+    "Long Beach, California",
+    "Northridge, California",
+    "Oxnard, California",
+    "San Diego, California",
+    "Santa Clarita, California",
+    "Westlake Village, California",
+    "Waterbury, Connecticut",
+    "Altamonte Springs, Florida",
+    "Brandon, Florida",
+    "Cutler Bay, Florida",
+    "Fleming Island, Florida",
+    "Jacksonville, Florida",
+    "Leesburg, Florida",
+    "Miami, Florida",
+    "Pembroke Pines, Florida",
+    "Port Charlotte, Florida",
+    "Augusta, Georgia",
+    "Honolulu, Hawaii",
+    "Arlington Heights, Illinois",
+    "Tinley Park, Illinois",
+    "Greenfield, Indiana",
+    "Baltimore, Maryland",
+    "New Bedford, Massachusetts",
+    "Saint Joseph, Michigan",
+    "Southfield, Michigan",
+    "Ridgeland, Mississippi",
+    "Springfield, Missouri",
+    "Las Vegas, Nevada",
+    "Nashua, New Hampshire",
+    "Rochester, New York",
+    "Morehead City, North Carolina",
+    "Wilmington, North Carolina",
+    "Cincinnati, Ohio",
+    "Corvallis, Oregon",
+    "Exton, Pennsylvania",
+    "Media, Pennsylvania",
+    "East Providence, Rhode Island",
+    "Amarillo, Texas",
+    "Dallas, Texas",
+    "El Paso, Texas",
+    "Fort Worth, Texas",
+    "Houston, Texas",
+    "Humble, Texas",
+    "Longview, Texas",
+    "McAllen, Texas",
+    "McKinney, Texas",
+    "Pasadena, Texas",
+    "San Antonio, Texas",
+    "Wylie, Texas",
+    "Ogden, Utah",
+    "Arlington, Virginia",
+    "Norfolk, Virginia",
+    "Richmond, Virginia",
+    "Redmond, Washington"
+   ],
+   "condition": "type_2_diabetes",
+   "version": "147d1ef45af5",
+   "sourceHash": "1f9a3aecdc61ce13b2e6b308e8c444f73d5950dd39c9ed593b9f7221c05dd5fa",
+   "items": [
+    {
+     "id": "NCT07900633-1",
+     "kind": "inclusion",
+     "text": "Ages eligible: 45 years or older",
+     "rule": {
+      "var": "age",
+      "op": ">=",
+      "value": 45
+     }
+    },
+    {
+     "id": "NCT07900633-2",
+     "kind": "inclusion",
+     "text": "Have type 2 diabetes",
+     "rule": {
+      "var": "t2d",
+      "op": "is",
+      "value": true
+     }
+    },
+    {
+     "id": "NCT07900633-3",
+     "kind": "inclusion",
+     "text": "Have a HbA1c value between ≥ 6.5% and ≤ 9.5% at screening",
+     "rule": {
+      "all": [
+       {
+        "var": "a1c",
+        "op": ">=",
+        "value": 6.5
+       },
+       {
+        "var": "a1c",
+        "op": "<=",
+        "value": 9.5
+       }
+      ]
+     }
+    },
+    {
+     "id": "NCT07900633-4",
+     "kind": "inclusion",
+     "text": "Are on stable treatment with an unchanged dose of at least 1 and no more than 4 antihyperglycemic therapies for at least 90 days before screening",
+     "rule": {
+      "all": [
+       {
+        "var": "diabetes_meds",
+        "op": ">=",
+        "value": 1
+       },
+       {
+        "var": "diabetes_meds",
+        "op": "<=",
+        "value": 4
+       },
+       {
+        "var": "meds_stable_90d",
+        "op": "is",
+        "value": true
+       }
+      ]
+     }
+    },
+    {
+     "id": "NCT07900633-5",
+     "kind": "inclusion",
+     "text": "Have an increased risk of cardiovascular events",
+     "rule": null
+    },
+    {
+     "id": "NCT07900633-6",
+     "kind": "inclusion",
+     "text": "Have a BMI ≥ 25.0 kg/m2 at screening",
+     "rule": {
+      "var": "bmi",
+      "op": ">=",
+      "value": 25
+     }
+    },
+    {
+     "id": "NCT07900633-7",
+     "kind": "inclusion",
+     "text": "Have a stable body weight (<5% body weight change) for 90 days prior to screening",
+     "rule": {
+      "not": {
+       "var": "weight_change_90d",
+       "op": "is",
+       "value": true
+      }
+     }
+    },
+    {
+     "id": "NCT07900633-8",
+     "kind": "inclusion",
+     "text": "Have a history of at least one self-reported unsuccessful dietary effort to reduce body weight",
+     "rule": {
+      "var": "diet_failed",
+      "op": "is",
+      "value": true
+     }
+    },
+    {
+     "id": "NCT07900633-9",
+     "kind": "exclusion",
+     "text": "Have a prior or planned surgical treatment for obesity (liposuction, cryolipolysis, or abdominoplasty allowed if performed >1 year before screening)",
+     "rule": {
+      "all": [
+       {
+        "var": "obesity_procedure",
+        "op": "is",
+        "value": true
+       },
+       {
+        "var": "team",
+        "op": "is",
+        "value": true
+       }
+      ]
+     }
+    },
+    {
+     "id": "NCT07900633-10",
+     "kind": "exclusion",
+     "text": "Have a prior or planned endoscopic procedure and/or device-based therapy for obesity (prior device-based therapy acceptable if device removal was more than 6 months prior to screening)",
+     "rule": {
+      "all": [
+       {
+        "var": "obesity_procedure",
+        "op": "is",
+        "value": true
+       },
+       {
+        "var": "team",
+        "op": "is",
+        "value": true
+       }
+      ]
+     }
+    },
+    {
+     "id": "NCT07900633-11",
+     "kind": "exclusion",
+     "text": "Have type 1 diabetes",
+     "rule": {
+      "var": "t1d",
+      "op": "is",
+      "value": true
+     }
+    },
+    {
+     "id": "NCT07900633-12",
+     "kind": "exclusion",
+     "text": "Have a history or diagnosis of New York Heart Association Functional Classification IV congestive heart failure",
+     "rule": {
+      "all": [
+       {
+        "var": "heart_failure_severe",
+        "op": "is",
+        "value": true
+       },
+       {
+        "var": "team",
+        "op": "is",
+        "value": true
+       }
+      ]
+     }
+    },
+    {
+     "id": "NCT07900633-13",
+     "kind": "exclusion",
+     "text": "Have had within 60 days prior to screening:",
+     "rule": {
+      "var": "heart_event_60d",
+      "op": "is",
+      "value": true
+     }
+    },
+    {
+     "id": "NCT07900633-14",
+     "kind": "exclusion",
+     "text": "Have received treatment combining sulfonylurea and insulin within 90 days prior to screening",
+     "rule": {
+      "var": "su_plus_insulin",
+      "op": "is",
+      "value": true
+     }
+    }
+   ]
+  },
+  {
+   "id": "NCT07995845",
+   "title": "A Real-World Study of GLP-1 RA Treatment Persistence in Patients With Non-insulin Treated T2Ds Using Biolinq Shine™",
+   "sponsor": "Biolinq Inc.",
+   "status": "RECRUITING",
+   "posted": "2026-12-15",
+   "updated": "2026-12-15",
+   "contact": {
+    "name": "Associate Director, Clinical Affairs",
+    "role": "CONTACT",
+    "phone": "833-317-5518",
+    "email": "abby@biolinq.com"
+   },
+   "places": [
+    "Walnut Creek, California",
+    "Englewood, Colorado",
+    "Long Island City, New York",
+    "New York, New York",
+    "San Antonio, Texas"
+   ],
+   "condition": "type_2_diabetes",
+   "version": "eae32d547fdc",
+   "sourceHash": "77659d2ce156f325d6c353f542c476d9e8acb4957202d68fb0cdaa3ffd8e8e5c",
+   "items": [
+    {
+     "id": "NCT07995845-1",
+     "kind": "inclusion",
+     "text": "Ages eligible: 22 years or older",
+     "rule": {
+      "var": "age",
+      "op": ">=",
+      "value": 22
+     }
+    },
+    {
+     "id": "NCT07995845-2",
+     "kind": "inclusion",
+     "text": "Meets Biolinq Shine system Indications for Use per approved commercial labeling, in the Investigator's opinion.",
+     "rule": null
+    },
+    {
+     "id": "NCT07995845-3",
+     "kind": "inclusion",
+     "text": "Able to read and understand English.",
+     "rule": {
+      "var": "english",
+      "op": "is",
+      "value": true
+     }
+    },
+    {
+     "id": "NCT07995845-4",
+     "kind": "inclusion",
+     "text": "Have a type 2 diabetes diagnosis, not on insulin, and eligible for GLP-1 therapy.",
+     "rule": {
+      "all": [
+       {
+        "var": "t2d",
+        "op": "is",
+        "value": true
+       },
+       {
+        "not": {
+         "var": "insulin",
+         "op": "is",
+         "value": true
+        }
+       },
+       {
+        "var": "team",
+        "op": "is",
+        "value": true
+       }
+      ]
+     }
+    },
+    {
+     "id": "NCT07995845-5",
+     "kind": "inclusion",
+     "text": "Have an HbA1c 6.5% - 10.0%.",
+     "rule": {
+      "all": [
+       {
+        "var": "a1c",
+        "op": ">=",
+        "value": 6.5
+       },
+       {
+        "var": "a1c",
+        "op": "<=",
+        "value": 10
+       }
+      ]
+     }
+    },
+    {
+     "id": "NCT07995845-6",
+     "kind": "inclusion",
+     "text": "Willing and able to participate in all study activities and study visits.",
+     "rule": {
+      "var": "can_attend",
+      "op": "is",
+      "value": true
+     }
+    },
+    {
+     "id": "NCT07995845-7",
+     "kind": "inclusion",
+     "text": "Willing and able to provide informed consent.",
+     "rule": null
+    },
+    {
+     "id": "NCT07995845-8",
+     "kind": "inclusion",
+     "text": "Possession of and able to use a compatible phone capable of utilizing Biolinq Shine system™.",
+     "rule": {
+      "all": [
+       {
+        "var": "smartphone",
+        "op": "is",
+        "value": true
+       },
+       {
+        "var": "team",
+        "op": "is",
+        "value": true
+       }
+      ]
+     }
+    },
+    {
+     "id": "NCT07995845-9",
+     "kind": "inclusion",
+     "text": "Be otherwise in good health, as determined by a healthcare professional.",
+     "rule": null
+    },
+    {
+     "id": "NCT07995845-10",
+     "kind": "exclusion",
+     "text": "1. History of stage 5 chronic renal insufficiency",
+     "rule": {
+      "var": "kidney_failure",
+      "op": "is",
+      "value": true
+     }
+    },
+    {
+     "id": "NCT07995845-11",
+     "kind": "exclusion",
+     "text": "2. Currently taking a Dipeptidyl peptidase-4 (DPP-4) inhibitor (gliptins)",
+     "rule": {
+      "var": "dpp4",
+      "op": "is",
+      "value": true
+     }
+    },
+    {
+     "id": "NCT07995845-12",
+     "kind": "exclusion",
+     "text": "3. Have a BMI <23.0 kg/m2",
+     "rule": {
+      "var": "bmi",
+      "op": "<",
+      "value": 23
+     }
+    },
+    {
+     "id": "NCT07995845-13",
+     "kind": "exclusion",
+     "text": "4. Have uncontrolled and potentially unstable diabetic retinopathy or maculopathy",
+     "rule": {
+      "all": [
+       {
+        "var": "retinopathy",
+        "op": "is",
+        "value": true
+       },
+       {
+        "var": "team",
+        "op": "is",
+        "value": true
+       }
+      ]
+     }
+    },
+    {
+     "id": "NCT07995845-14",
+     "kind": "exclusion",
+     "text": "5. Presence or history of pancreatitis (acute or chronic)",
+     "rule": {
+      "var": "pancreatitis",
+      "op": "is",
+      "value": true
+     }
+    },
+    {
+     "id": "NCT07995845-15",
+     "kind": "exclusion",
+     "text": "6. Presently classified as being in New York Heart Association Class III or IV heart failure",
+     "rule": {
+      "var": "heart_failure_severe",
+      "op": "is",
+      "value": true
+     }
+    },
+    {
+     "id": "NCT07995845-16",
+     "kind": "exclusion",
+     "text": "7. Pregnancy 2. Previous GLP-1 use within the last 90 days. 3. Previous obesity medication use within the last 90 days. 4. Previous use of a commercial CGM within the last 90 days. 5. History of bariatric surgery or Endoscopic Sleeve Gastroplasty. 6. Unwilling to use the Biolinq Shine system in conjunction with their GLP-1 therapy.",
+     "rule": {
+      "any": [
+       {
+        "var": "pregnant",
+        "op": "is",
+        "value": true
+       },
+       {
+        "var": "glp1_90d",
+        "op": "is",
+        "value": true
+       },
+       {
+        "var": "obesity_drug_90d",
+        "op": "is",
+        "value": true
+       },
+       {
+        "var": "cgm_90d",
+        "op": "is",
+        "value": true
+       },
+       {
+        "var": "obesity_procedure",
+        "op": "is",
+        "value": true
+       },
+       {
+        "var": "team",
+        "op": "is",
+        "value": true
+       }
+      ]
+     }
+    },
+    {
+     "id": "NCT07995845-17",
+     "kind": "exclusion",
+     "text": "8. Is actively participating in an investigational study (drug or device) wherein he/she has received treatment from an investigational study drug or device in the last 2 weeks before screening.",
+     "rule": {
+      "var": "other_trial",
+      "op": "is",
+      "value": true
+     }
+    },
+    {
+     "id": "NCT07995845-18",
+     "kind": "exclusion",
+     "text": "9. Diagnosed with a medical condition(s) that in the Investigator opinion could present a risk to the safety or welfare of the participant and/or the treatment requirements may interfere with the protocol compliance requirements.",
+     "rule": null
+    }
+   ]
+  },
+  {
+   "id": "NCT07956143",
+   "title": "Stelo SPARK Study: Behavioral and Glycemic Effects of Glucose Visibility",
+   "sponsor": "DexCom, Inc.",
+   "status": "RECRUITING",
+   "posted": "2026-11-24",
+   "updated": "2026-11-24",
+   "contact": {
+    "name": "Matthew Johnson",
+    "role": "CONTACT",
+    "phone": "858 704 2428",
+    "email": "BeSciResearch@Dexcom.com"
+   },
+   "places": [
+    "San Diego, California"
+   ],
+   "condition": "type_2_diabetes",
+   "version": "93bff9d45fb8",
+   "sourceHash": "c7314ca6137edca043052a8d2cf7e64f76ae2bab942f5fddaf026f1bbde7dcea",
+   "items": [
+    {
+     "id": "NCT07956143-1",
+     "kind": "inclusion",
+     "text": "Ages eligible: 18 years or older",
+     "rule": {
+      "var": "age",
+      "op": ">=",
+      "value": 18
+     }
+    },
+    {
+     "id": "NCT07956143-2",
+     "kind": "inclusion",
+     "text": "Ages ≥ 18 years (at the time of the Screening Visit)",
+     "rule": {
+      "var": "age",
+      "op": ">=",
+      "value": 18
+     }
+    },
+    {
+     "id": "NCT07956143-3",
+     "kind": "inclusion",
+     "text": "Willing to wear the Systems for the total duration of study wear per session",
+     "rule": {
+      "var": "wear_sensor_ok",
+      "op": "is",
+      "value": true
+     }
+    },
+    {
+     "id": "NCT07956143-4",
+     "kind": "inclusion",
+     "text": "Willing to comply with all study-session specific instructions and procedures",
+     "rule": {
+      "var": "can_attend",
+      "op": "is",
+      "value": true
+     }
+    },
+    {
+     "id": "NCT07956143-5",
+     "kind": "inclusion",
+     "text": "Able to speak, read, and write English",
+     "rule": {
+      "var": "english",
+      "op": "is",
+      "value": true
+     }
+    },
+    {
+     "id": "NCT07956143-6",
+     "kind": "exclusion",
+     "text": "Presence of extensive skin changes/diseases at sensor wear site(s) that preclude wearing the sensor(s) on skin (e.g., extensive psoriasis, recent burns or severe sunburn, extensive eczema, extensive scarring, extensive tattoos, or dermatitis herpetiformis)",
+     "rule": {
+      "all": [
+       {
+        "var": "skin_condition",
+        "op": "is",
+        "value": true
+       },
+       {
+        "var": "team",
+        "op": "is",
+        "value": true
+       }
+      ]
+     }
+    },
+    {
+     "id": "NCT07956143-7",
+     "kind": "exclusion",
+     "text": "Known severe allergy to medical-grade adhesives",
+     "rule": {
+      "var": "adhesive_allergy",
+      "op": "is",
+      "value": true
+     }
+    },
+    {
+     "id": "NCT07956143-8",
+     "kind": "exclusion",
+     "text": "Required or scheduled to have a Magnetic Resonance Imaging (MRI) scan, Computed Tomography (CT) scan, or diathermy",
+     "rule": {
+      "var": "scan_planned",
+      "op": "is",
+      "value": true
+     }
+    },
+    {
+     "id": "NCT07956143-9",
+     "kind": "exclusion",
+     "text": "Currently using Hydroxyurea for treatment",
+     "rule": {
+      "var": "hydroxyurea",
+      "op": "is",
+      "value": true
+     }
+    },
+    {
+     "id": "NCT07956143-10",
+     "kind": "exclusion",
+     "text": "Any condition or current treatment (medication) that, in the opinion of the Investigator, would interfere with their participation in the study session, use of the device or pose excessive risk to study staff. Some examples of conditions that Investigators may consider exclusionary are HIV, Hepatitis B, or Hepatitis C infections; active illegal substance use; or active psychiatric disorder.",
+     "rule": null
+    },
+    {
+     "id": "NCT07956143-11",
+     "kind": "exclusion",
+     "text": "Work for a Pharmaceutical or medical equipment manufacturer, Market research or advertising firm , or Public relations firm.",
+     "rule": {
+      "var": "industry_job",
+      "op": "is",
+      "value": true
+     }
+    }
+   ]
+  }
+ ]
+}

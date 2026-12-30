@@ -1,0 +1,6 @@
+{
+  "sites": [
+    { "id": "bayview", "name": "Bayview Study Office", "origin": "http://localhost:8091", "trials": ["NCT07905001", "NCT07776613", "NCT07866430", "NCT07995845"], "wantsRecords": true },
+    { "id": "fernhill", "name": "Fernhill Study Office", "origin": "http://localhost:8092", "trials": ["NCT07965893", "NCT07737951", "NCT07869355", "NCT07768436", "NCT07866066", "NCT07900633", "NCT07956143"], "wantsRecords": false }
+  ]
+}

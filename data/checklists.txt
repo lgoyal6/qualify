@@ -1,0 +1,146 @@
+# rule :: words that appear in exactly one line of the trial's own eligibility text on ClinicalTrials.gov.
+# "-" the study team must judge it. "~" the line only explains another line. Lines not listed here count as "-".
+# Written by Claude Opus 5.6 from the trial text. Not reviewed by a clinician or by the study teams.
+## NCT07905001 breast_cancer
+can_attend :: Willing and able to comply with all scheduled visits
+bc & (metastatic | locally_advanced) & hr_positive & !her2_positive :: histological or cytological diagnosis
+progressed & team :: Disease progression following prior standard therapy
+tissue_ok :: Willingness to provide tumor tissue
+ecog <= 1 :: Eastern Cooperative Oncology Group
+!pregnant & contraception_ok :: Negative serum or urine pregnancy test
+brain_mets_unstable :: brain metastases
+serious_illness :: Uncontrolled infection or significant
+heart_disease :: Clinically significant cardiovascular
+pregnant | breastfeeding :: Pregnancy or breastfeeding
+other_trial :: another interventional clinical study
+## NCT07965893 breast_cancer
+bc & metastatic :: Confirmed diagnosis of metastatic breast cancer
+ecog <= 2 :: ECOG performance status
+doctor_clearance :: Physician medical clearance
+unstable_bone_mets :: Unstable bone metastases
+heart_lung_uncontrolled :: Uncontrolled cardiovascular
+mobility_limits :: Notable reduction in mobility
+## NCT07866430 breast_cancer
+bc & stage >= 1 & stage <= 3 :: histologically confirmed breast cancer
+er_positive & !her2_positive :: Tumors must be estrogen receptor-positive
+surgery_first :: planned to undergo surgery upfront
+age >= 18 :: Age ≥18 years.
+postmenopausal & female :: Participants must be postmenopausal female
+ecog <= 2 :: ECOG performance status
+~ :: adequate organ and marrow function as defined below
+!bc_treated :: must not have received prior therapy
+~ :: Age ≥60 years
+~ :: 12 months of spontaneous amenorrhea
+~ :: Prior bilateral oophorectomy
+~ :: with hysterectomy and laboratory values
+other_trial :: any other investigation agents
+letrozole_allergy :: History of allergic reactions
+serious_illness :: uncontrolled intercurrent illness
+!female :: Male participants at birth
+severe_osteoporosis :: History of severe osteoporosis
+## NCT07776613 breast_cancer
+age >= 18 :: 18 years of age
+bc & metastatic & bone_mets & hr_positive & endocrine_therapy :: metastatic breast cancer to bones
+osteoporosis :: or history of fragility fracture
+bone_drug :: Prior therapy with a bone-modifying agent
+mi_stroke_1y :: History of myocardial infarction or stroke
+dental_unhealed :: non-healed dental
+onj :: osteonecrosis of the jaw
+## NCT07768436 breast_cancer
+bc & recent_dx_3mo & team :: histologically confirmed adenocarcinoma
+age >= 70 :: 70 years of age
+~ :: may have received hormonal therapy
+~ :: Cohort 1 only
+~ :: CrCl (mL/min) =
+stage >= 4 :: Stage IV breast cancer
+her2_positive :: positive 3+/amplified
+## NCT07737951 breast_cancer
+~ :: Individuals must meet all the following
+age >= 18 :: Age ≥18 years
+bc & stage >= 1 & stage <= 3 & hr_positive :: Diagnosis of stage I-III hormone receptor-positive
+postmenopausal :: Postmenopausal
+on_ai :: Currently receiving an aromatase inhibitor
+ai_joint_pain :: Report joint pain
+joint_pain_score >= 3 :: Report worst pain
+english :: Able to complete study procedures in English
+can_attend :: Willing to be randomized
+~ :: An individual who meets any
+chemo_radiation_now :: Undergoing active cancer treatment
+heart_lung_uncontrolled :: Uncontrolled cardiac or pulmonary
+exercise_minutes >= 150 :: Currently engaged in regular structured
+mind_body_2x :: Currently participating in Tai Chi
+inflammatory_arthritis :: inflammatory arthritic conditions
+recent_surgery_6w :: Recent surgery or joint injection
+steroid_opioid_change :: Initiation or dose change
+stopping_ai :: Planned discontinuation
+!female :: limited to women with breast cancer
+## NCT07869355 breast_cancer
+age >= 18 :: Age ≥ 18 years
+bc & new_dx & stage >= 1 & stage <= 3 & hr_positive :: Newly diagnosed stage I-III luminal
+ui_health_surgery :: Planned surgical resection
+english :: Ability to speak, read, write
+ecog <= 1 :: ECOG performance status
+restricted_diet :: Currently following a MedDiet
+!food_storage :: Lack of access to a space
+meals_provided :: Living in facility
+kidney_disease :: Chronic CKD
+gi_surgery :: History of GI surgery
+diabetes :: Type 1 or Type 2 diabetes
+autoimmune :: Autoimmune or Inflammatory disease
+pregnant | breastfeeding | team :: We will not exclude other neoadjuvant
+## NCT07866066 type_2_diabetes
+a1c >= 7.5 & a1c <= 10.5 :: HbA1c of
+t2d & metformin_stable_90d & !other_diabetes_drug & team :: Treatment of Type 2 diabetes
+bmi >= 25 :: Body mass index
+t1d | dka :: Type 1 diabetes mellitus
+retinopathy & team :: currently receiving or planning to receive treatment for diabetic retinopathy
+retinopathy & team :: diagnosis of proliferative diabetic retinopathy
+severe_hypo_6mo :: episode of severe hypoglycemia
+hypo_unaware :: hypoglycemia unawareness
+weight_change_90d :: Self-reported change in body weight
+obesity_procedure & team :: Previous or planned (during the trial) surgical
+~ :: liposuction and/or abdominoplasty
+~ :: laparoscopic adjustable gastric banding
+## NCT07900633 type_2_diabetes
+t2d :: Have type 2 diabetes
+a1c >= 6.5 & a1c <= 9.5 :: HbA1c value
+diabetes_meds >= 1 & diabetes_meds <= 4 & meds_stable_90d :: stable treatment with an unchanged dose
+bmi >= 25 :: BMI
+!weight_change_90d :: stable body weight
+diet_failed :: unsuccessful dietary effort
+obesity_procedure & team :: surgical treatment for obesity
+obesity_procedure & team :: endoscopic procedure
+t1d :: Have type 1 diabetes
+heart_failure_severe & team :: New York Heart Association
+heart_event_60d :: Have had within 60 days
+~ :: acute myocardial infarction
+~ :: stroke
+~ :: hospitalization for congestive heart failure, or
+~ :: revascularization procedure
+su_plus_insulin :: sulfonylurea and insulin
+## NCT07995845 type_2_diabetes
+english :: Able to read and understand English
+t2d & !insulin & team :: type 2 diabetes diagnosis
+a1c >= 6.5 & a1c <= 10.0 :: Have an HbA1c
+can_attend :: Willing and able to participate in all study
+smartphone & team :: compatible phone
+~ :: Medical condition that in the Investigator opinion could present a risk to the safety or welfare of the participant or is contraindicated
+kidney_failure :: stage 5 chronic renal
+dpp4 :: Dipeptidyl peptidase-4
+bmi < 23.0 :: Have a BMI
+retinopathy & team :: diabetic retinopathy or maculopathy
+pancreatitis :: Presence or history of pancreatitis
+heart_failure_severe :: New York Heart Association
+pregnant | glp1_90d | obesity_drug_90d | cgm_90d | obesity_procedure | team :: Pregnancy 2. Previous GLP-1
+~ :: Unwilling to continue using
+other_trial :: actively participating in an investigational study
+## NCT07956143 type_2_diabetes
+age >= 18 :: Ages ≥ 18 years
+wear_sensor_ok :: Willing to wear the Systems
+can_attend :: Willing to comply with all
+english :: Able to speak, read
+skin_condition & team :: extensive skin changes
+adhesive_allergy :: allergy to medical-grade adhesives
+scan_planned :: Magnetic Resonance Imaging
+hydroxyurea :: Hydroxyurea
+industry_job :: Work for a Pharmaceutical
