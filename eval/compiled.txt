@@ -1,0 +1,298 @@
+# Written by Claude Opus 5.6 with the doctors' labels hidden. Rules come from the criterion text; answers from the patient note.
+# Answer policy, fixed before scoring:
+#  - state what the note says;
+#  - answer "no" for a major diagnosis, treatment or event that a note like this would record if it were true;
+#  - leave unknown: tests not reported, minor history, allergies, logistics, language, and investigator judgement.
+#  - every note says the patient consents and will comply, so consent and compliance are "yes".
+# "- " means the criterion was not turned into a question.
+## P01 age=27 female pregnant gest_weeks=13 blood_sample hb_g_l=89 !sickle !epilepsy !diabetes !eclampsia !intellectual_disability consent !multiples complies
+783: female & age >= 15 & age <= 45 & lives_in_area
+784: pregnant & gest_weeks < 23
+785: !blood_sample
+786: hb_g_l < 90
+787: sickle | epilepsy | diabetes
+788: eclampsia
+789: intellectual_disability | metabolic_disorder
+790: !consent
+791: multiples
+792: plans_absence
+793: plans_deliver_elsewhere
+## P02 age=5 !female !pregnant !breastfeeding consent !renal_insufficiency !liver_insufficiency !alcohol_abuse !army_recruit inpatient_needed
+741: pta_suspected
+742: consent
+743: daily_email
+744: speaks_fi_sv
+745: !female | contraception
+746: pta_confirmed
+747: allergy_penicillin
+748: allergy_metronidazole
+749: metronidazole_1mo
+750: pregnant
+751: breastfeeding
+752: renal_insufficiency
+753: liver_insufficiency
+754: alcohol_abuse
+755: other_trial
+756: inpatient_needed
+757: tonsillectomy_30d
+758: army_recruit
+## P03 age=15 suspected_appendicitis from_ed abdominal_imaging
+415: age >= 8 & age <= 18
+416: from_ed & suspected_appendicitis
+417: abdominal_imaging
+418: mri_metal
+419: claustrophobia | needs_sedation
+## P04 age=21 fap consent !cancer_3y !major_surgery_2w !severe_illness !gi_bleed !female !pregnant !breastfeeding !anticoagulant
+499: age >= 18 & fap
+500: duodenal_polyps_mm >= 5
+501: !major_surgery_2w
+502: who_ps <= 1
+503: normal_wbc & platelets >= 120 & hb_g_dl > 12
+504: normal_liver_tests
+505: stops_nsaids
+506: consent
+507: investigational_drug_4w
+508: cancer_3y
+509: severe_illness
+510: abnormal_labs
+511: gi_bleed
+512: anticoagulant
+513: pregnant | breastfeeding
+514: allergy_study_drug
+## P05 age=72 !female !pregnant claudication consent !prior_angiogenic !antineoplastic !acute_infection !mi_3mo limb_ischemia
+553: age > 18
+554: abi < 0.7
+555: limb_ischemia & (rest_pain | claudication_100m | ulcers)
+556: claudication
+557: not_revasc_candidate
+558: !consent
+559: prior_angiogenic
+560: allergy_study_drug
+561: antineoplastic
+562: life_limiting_illness
+563: -
+564: -
+565: wbc > 15000
+566: wbc < 4000
+567: creatinine > 3.0 & !hemodialysis
+568: pregnant | plans_pregnancy
+569: mi_3mo
+## P06 shock !ards heart_rate_over_90 tachypnea !vasopressors !ventilated !dnr !moribund
+185: shock | ards
+186: heart_rate_over_90
+187: tachypnea | ventilated
+188: vasopressors
+189: hypoperfusion_sign
+190: pf_ratio <= 200
+191: bilateral_infiltrates
+192: !left_atrial_htn & ventilated
+193: moribund
+194: dnr
+## P07 age=46 insomnia
+654: age >= 21 & age <= 65
+655: bmi >= 25 & bmi <= 45
+656: sleep_hours <= 7
+657: sleep_medication
+658: sleep_apnea
+659: shift_work
+## P08 age=51 female postmenopausal t2d !diabetes_drugs !walker !fragility_fracture !charcot !steroids !bone_disease !alcohol_abuse !gi_disease !renal_insufficiency !liver_insufficiency !glitazone !high_energy_trauma !pathologic_fracture !bone_drugs !unstable_cv
+525: female & postmenopausal & age >= 55 & age <= 75
+526: t2d & diabetes_years > 5 & diabetes_drugs
+527: bmi >= 19 & bmi <= 35
+528: !walker & !long_inactivity
+529: fragility_fracture
+530: charcot
+531: steroids | bone_disease
+532: alcohol_abuse | drug_abuse | gi_disease | renal_insufficiency | liver_insufficiency
+533: chronic_interacting_drugs
+534: glitazone
+535: high_energy_trauma
+536: pathologic_fracture
+537: bone_drugs
+538: unstable_cv | uncontrolled_htn
+539: mri_contraindication
+540: bmi > 35
+## P09 fever_days=2 temp_c=39 !autoimmune !cancer
+31: fever_over_week
+32: temp_c > 38
+33: fever_over_week & workup_no_diagnosis
+34: autoimmune | cancer
+35: -
+36: self_discharge
+## P10 age=32 consent abdominal_trauma !ongoing_trial
+364: age >= 18
+365: consent
+366: abdominal_trauma & laparotomy_primary_closure
+367: acute_abdomen & laparotomy_primary_closure
+368: allergy_chlorhexidine
+369: ais_six
+370: asa >= 5
+371: pregnant | breastfeeding
+372: damage_control_laparotomy
+373: preop_incision
+374: other_trial
+## P11 age=21 adenoma !ibd
+515: adenoma
+516: age > 18
+517: age < 18
+518: ibd
+## P12 age=28 female consent complies !good_health !pregnant !major_psychiatric !rabies_vaccine
+295: age >= 18 & age <= 60 & !pregnant
+296: consent
+297: complies
+298: good_health
+299: pregnant | breastfeeding | no_contraception
+300: other_trial
+301: rabies_vaccine
+302: rabies_ig
+303: major_psychiatric | seizures
+## P13 consent cough !chest_tube respiratory_distress !female !pregnant
+37: consent
+38: cough | dyspnea
+39: chest_tube
+40: skin_lesions_chest
+41: respiratory_distress
+42: pregnant
+## P14
+880: -
+881: copd_registered
+882: gold_2_or_3
+## P15 bipolar depressive_symptoms !serious_medical_illness !intellectual_disability !pregnant !breastfeeding axis1 !antipsychotics !thyroxine
+133: parent_bipolar
+134: manic_symptoms | depressive_symptoms | psychotic_symptoms | adhd_symptoms
+135: axis1
+136: serious_medical_illness
+137: intellectual_disability
+138: antipsychotics
+139: cannot_complete_tests
+140: pregnant | breastfeeding
+141: thyroxine | hormone_therapy
+## P16 consent good_health !hiv_stage_3_4 !chronic_disease !lives_in_area
+481: lives_in_area
+482: age >= 18 & age <= 50 & !pregnant
+483: cd4 >= 350
+484: hiv_status_known
+485: good_health
+486: consent
+487: hiv_stage_3_4
+488: chronic_disease
+489: plans_to_move
+490: allergy_study_drug
+491: pregnant
+## P17 age=30 dyspnea in_ed !trauma !severe_renal !cardiogenic_shock
+216: in_ed & dyspnea & age > 40 & triage >= 3
+217: trauma
+218: severe_renal
+219: cardiogenic_shock
+220: transfer_24h
+## P18 consent !pregnant !elective_cesarean !renal_insufficiency !liver_insufficiency !vascular_disease !atony_risk
+209: elective_cesarean
+210: consent
+211: pregnant & term
+212: !consent
+213: allergy_study_drug
+214: atony_risk
+215: liver_insufficiency | renal_insufficiency | vascular_disease
+## P19 age=40 severe_pain !reduced_consciousness !cannot_answer
+195: severe_pain
+196: age < 18
+197: reduced_consciousness
+198: cannot_answer
+199: prisoner
+## P20 age=2 !female consent kawasaki wbc=17580 !cyclophosphamide !anti_tnf !steroids !sulfasalazine !neuro_autoimmune !hiv !immunosuppressants !severe_comorbidity !tb !drug_abuse !severe_infection
+68: !female & age <= 20
+69: consent
+70: kawasaki
+71: -
+72: platelets < 100000
+73: wbc < 3000
+74: blood_count_far_off
+75: other_trial | investigational_drug_4w
+76: female & age >= 12
+77: allergy_study_drug
+78: cyclophosphamide
+79: anti_tnf | steroids
+80: sulfasalazine
+81: severe_infection
+82: neuro_autoimmune
+83: hiv | immunosuppressive_disease
+84: tb | tb_risk
+85: lyme_untreated
+86: severe_comorbidity
+87: hepatitis_exposure | neuro_autoimmune
+88: live_vaccine_30d
+89: -
+90: past_noncompliance
+91: immunosuppressants
+## P21 age=8 gcs=6 !penetrating_injury !fixed_pupils_gcs3 !neurodevelopmental !posttraumatic_seizure !refractory_shock
+460: gcs <= 8 & abnormal_ct
+461: age >= 1 & age <= 16
+462: ventilated
+463: past_6_hours
+464: penetrating_injury
+465: fixed_pupils_gcs3
+466: cervical_cord_injury
+467: neurodevelopmental
+468: isolated_epidural
+469: posttraumatic_seizure & normal_ct
+470: refractory_shock
+## P22 consent urine_ml_kg_h=0.2 creatinine=1.3 !chronic_dialysis !chronic_high_creatinine
+333: cardiac_surgery
+334: urine_ml_kg_h < 0.5 & oliguria_3h_despite_furosemide
+335: furosemide_60mg
+336: !consent
+337: chronic_dialysis
+338: chronic_high_creatinine
+## P23 consent
+635: lipid_drug
+636: lipid_drug & lipid_drug_months >= 3
+637: lipid_drug & lipid_drug_stable_6w
+638: !consent
+639: !recent_lipid_sample
+## P24 age=8 injured bike_incident !motor_vehicle !hit_by_rider !dead_on_arrival
+471: age >= 0 & age <= 15
+472: at_study_hospital
+473: injured
+474: bike_incident
+475: motor_vehicle
+476: hit_by_rider
+477: bull_bars
+478: !parent_speaks_english
+479: dead_on_arrival
+480: -
+## P25 age=18 !female fever_24h !pregnant !breastfeeding blood_dyscrasia !epilepsy !psoriasis !antimalarial_2w !severe_malaria !organ_disease !alcohol_abuse !drug_abuse complies !cannot_swallow
+958: age >= 18 & falciparum_smear & fever_24h
+959: glucose >= 60
+960: falciparum_rdt
+961: !female | (!pregnant & contraception)
+962: severe_malaria
+963: pregnant | breastfeeding
+964: allergy_study_drug
+965: blood_dyscrasia
+966: epilepsy | psoriasis
+967: antimalarial_2w
+968: organ_disease
+969: cannot_swallow
+970: investigational_drug_30d
+971: alcohol_abuse | drug_abuse
+972: interacting_drugs
+973: -
+974: !complies
+975: plans_to_leave
+976: prior_participation
+## P26 age=44 !female !pregnant !breastfeeding upper_gi_bleed !cancer !severe_renal !gastric_surgery !pyloric_stenosis
+584: (upper_gi_bleed | dyspepsia) & low_dose_aspirin
+585: endoscopy_ulcer
+586: needs_aspirin_long_term
+587: age >= 18
+588: esophagitis
+589: pyloric_stenosis
+590: gastric_surgery
+591: thrombocytopenia
+592: severe_renal
+593: cancer
+594: allergy_study_drug
+595: pregnant | breastfeeding | no_contraception
+596: psychosomatic
+597: interacting_drugs
+598: absorption_disorder

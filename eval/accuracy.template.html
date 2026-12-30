@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How accurate is Qualify?</title>
+<link rel="stylesheet" href="style.css">
+<style>
+.paper { background: #fff; padding: 32px clamp(20px, 3vw, 44px); overflow-x: auto; } table { border-collapse: collapse; width: 100%; min-width: 720px; }
+th, td { text-align: left; vertical-align: top; padding: 12px 16px 12px 0; border-bottom: 1px solid var(--rule); } thead th { vertical-align: bottom; } h1 { max-width: 18ch; font-size: clamp(2.25rem, 5vw, 4rem); }
+.text { max-width: 66ch; } main { padding-top: 32px; } section + section { margin-top: 56px; }
+</style>
+</head>
+<body>
+<header class="top"><a class="brand" href="./">Qualify</a><nav aria-label="Page"><a href="./#questions">Questions</a><a href="./#matches">Trials</a><a href="./#permission">Permission</a></nav></header>
+<main>
+<section>
+  <h1>It says it does not know about half the time.</h1>
+  <p class="text" style="margin-top:28px">We compared Qualify's checks with doctors' own judgments on {{N}} eligibility rules, from {{PAIRS}} patient and trial pairs. In {{BLOCKERS}} cases a doctor said the rule kept the patient out. Qualify said the rule fit in {{WRONG}} of them.</p>
+</section>
+<section>
+  <h2>The score</h2>
+  <div class="paper" tabindex="0" role="region" aria-label="Score table"><table><thead><tr><th></th>{{HEAD}}</tr></thead><tbody>
+{{ROWS}}
+</tbody></table></div>
+</section>
+<section class="text">
+  <h2>How to read this</h2>
+  <p>{{BLOCKERS}} blocked cases is a small number, so zero mistakes here does not mean zero mistakes for everyone.</p>
+  <p>When Qualify did rule someone out, doctors often disagreed or said the note did not have enough information. Treat "ruled out" as a reason to check the rule yourself, not as a final answer.</p>
+  <p>An AI model, Claude Opus 5.6, wrote both the rules and the answers it took from each patient's note, before the doctors' labels were opened. It may have seen this public dataset in training. A person answering for themselves will leave different gaps.</p>
+  <p>We chose every pair that had a doctor-confirmed block and an equal number without one, mixed them, and scored the first {{PAIRS}} of 52. We left out {{SKIPPED}} rules that doctors marked as not applicable. The trials in this test are older ones, not the trials on the main page.</p>
+  <p>The labels come from the TrialGPT criterion annotations published by the US National Institutes of Health. The patients are short case descriptions from that public research set.</p>
+</section>
+<section>
+  <h2>Every disagreement about a block</h2>
+  <div class="paper" tabindex="0" role="region" aria-label="Disagreements"><table><thead><tr><th scope="col">Rule</th><th scope="col">Qualify</th><th scope="col">Doctor</th></tr></thead><tbody>
+{{MISSES}}
+</tbody></table></div>
+</section>
+</main>
+</body>
+</html>
