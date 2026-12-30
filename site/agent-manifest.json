@@ -1,0 +1,80 @@
+{
+  "brand": "Qualify Assistant",
+  "networks": [
+    {
+      "name": "qualify",
+      "front_man": "qualify_assistant",
+      "hocon": "./qualify.network.json",
+      "description": "Explains clinical trial rules and uses the permission you signed. It never sees your health answers.",
+      "tags": [
+        "agentified-website"
+      ],
+      "sample_queries": [
+        "Which trials am I a likely match for?",
+        "Explain the rules of trial NCT07905001 in plain words.",
+        "Are there newer breast cancer trials you have not checked yet?",
+        "What does a study site learn about me?",
+        "Can you tell me whether I should join a trial?"
+      ]
+    }
+  ],
+  "llm_router": {
+    "base_url": "https://api.otari.ai/api/v1",
+    "mock": false,
+    "byok_router": "https://api.otari.ai/api/v1"
+  },
+  "allowed_peers": [],
+  "peer_policy": {
+    "mode": "closed",
+    "deny_origins": [],
+    "note": "Local agents and page-local actions only."
+  },
+  "agent_mcp": {
+    "protocol": "qualify-agent-mcp/v1",
+    "network": "qualify",
+    "front_man": "qualify_assistant",
+    "available": false,
+    "reason": "This is a static bundle; a public MCP facade requires an application host."
+  },
+  "theme": {
+    "primary": "#2a2c8f"
+  },
+  "linking": {
+    "protocol": "qualify-link/v1",
+    "exports": [
+      {
+        "network": "qualify",
+        "front_man": "qualify_assistant",
+        "aliases": [
+          "qualify",
+          "qualify_assistant"
+        ],
+        "url": "qualify"
+      }
+    ],
+    "imports": [],
+    "link_updates": {
+      "mode": "browser-local"
+    }
+  },
+  "deployment": {
+    "mode": "static",
+    "self_contained_runtime": true,
+    "browser_mock": false,
+    "direct_byok": true,
+    "direct_mcp_requires_cors": true,
+    "public_mcp_facade": false
+  },
+  "actions": {
+    "version": 1,
+    "module": "./site-actions.js",
+    "bridge": "./bridge/action-bridge.html",
+    "agentTools": [
+      "get_prescreen_state",
+      "read_trial_rules",
+      "look_for_new_trials",
+      "send_likely_match",
+      "cancel_permission"
+    ]
+  }
+}

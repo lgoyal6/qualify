@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Qualify: find a clinical trial without handing over your medical answers</title>
+<meta name="description" content="Answer once in your browser. Your agent checks clinical trials and, with your passkey-signed permission, tells a study site you are a likely match. Your answers stay with you.">
+<link rel="agent-manifest" href="agent-manifest.json">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="assistant.css">
+<script type="module" src="script.js"></script>
+<script type="module" src="site.js"></script>
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="./">Qualify</a>
+  <nav aria-label="Page"><a href="#questions">Questions</a><a href="#matches">Trials</a><a href="#permission">Permission</a><a href="#assistant">Assistant</a><a href="accuracy.html">Accuracy</a></nav>
+</header>
+<main>
+<section class="hero" aria-labelledby="hero-title">
+  <h1 id="hero-title">Your agent finds the trial. Your answers stay with you.</h1>
+  <div class="lead">
+    <p>Answer health questions once, here in your browser. Your agent checks clinical trials, shows a study site that you sent it, and says one thing: likely match.</p>
+    <p class="row"><a class="button" href="#questions">Start with my condition</a> <button class="plain" data-do="example">Try an example patient</button></p>
+  </div>
+</section>
+
+<section id="questions" class="forms" aria-label="Your answers and what a study site gets">
+  <p id="example-note" class="banner" hidden>This is an example patient. She is made up. <button class="plain" data-do="restart">Clear and use my own answers</button></p>
+  <p id="storage-note" class="banner" hidden>This browser is not saving data, so your answers will be gone when you close the tab.</p>
+  <div class="sheet white">
+    <h2>Your sheet</h2>
+    <p class="sub">Kept in this browser</p>
+    <form id="ask" class="ask" novalidate aria-live="polite"></form>
+    <p id="mine-empty" class="empty">Your answers will be listed here.</p>
+    <ul id="mine" class="lines"></ul>
+    <p class="row"><button class="quiet" data-do="erase">Delete everything</button><span data-note="erase" class="note"></span></p>
+  </div>
+  <aside class="sheet yellow" aria-label="The study site's copy">
+    <h2>The study site's copy</h2>
+    <p class="sub">All that is ever sent</p>
+    <ul id="theirs" class="lines"></ul>
+    <p id="theirs-count" class="stays"></p>
+  </aside>
+</section>
+
+<section id="matches" aria-labelledby="matches-title">
+  <h2 id="matches-title">Your trials</h2>
+  <p class="intro">These are real trials from ClinicalTrials.gov. A likely match is a reason to ask the study team. It is not medical advice, and only they can say yes.</p>
+  <p id="trials-empty" class="empty">Choose a condition above to see its trials.</p>
+  <ul id="trials" class="trials"></ul>
+  <div id="newest" hidden><h3>Newer trials we have not turned into questions yet</h3><ul></ul></div>
+</section>
+
+<section id="permission" aria-labelledby="permission-title">
+  <h2 id="permission-title">Your permission slip</h2>
+  <p class="intro">Your agent has its own key. It can only use it for what you sign here. It never holds your passkey or a password.</p>
+  <div class="desk">
+    <div id="slip" class="slip none">
+      <h3>My agent may tell these study sites that I am a likely match, without asking me each time.</h3>
+      <div id="slip-form">
+        <fieldset id="slip-sites"><legend>Study sites</legend></fieldset>
+        <div class="pair">
+          <label>For <select id="slip-hours"><option value="24">1 day</option><option value="168" selected>7 days</option><option value="720">30 days</option></select></label>
+          <label>At most <select id="slip-uses"><option value="3">3 messages</option><option value="10" selected>10 messages</option></select></label>
+        </div>
+        <p class="not">It may not send my answers, my name or my records.</p>
+        <button data-do="sign">Sign with my passkey</button>
+        <p class="note" data-note="sign" role="alert"></p>
+      </div>
+      <div id="slip-done" hidden>
+        <p id="slip-status" class="stamp"></p>
+        <p id="slip-terms"></p>
+        <p id="slip-sign" class="signature"></p>
+        <p class="row"><button class="danger" data-do="revoke">Cancel this permission</button><button class="plain" data-do="tryCancelled" hidden>Try the cancelled permission</button></p>
+        <p class="note" data-note="revoke" role="alert"></p>
+      </div>
+    </div>
+    <div class="activity">
+      <h3>What your agent did</h3>
+      <p id="watching"></p>
+      <p class="row"><button data-do="check">Check for trials now</button><button class="plain" data-do="replay" hidden>Replay the night of October 29</button></p>
+      <p class="note" data-note="check" role="alert"></p><p class="note" data-note="replay" role="alert"></p>
+      <p id="log-empty" class="empty">Nothing yet.</p>
+      <ol id="log" class="log"></ol>
+    </div>
+  </div>
+</section>
+
+<section id="assistant" class="assistant" aria-labelledby="assistant-heading">
+  <h2 id="assistant-heading">Ask about your trials</h2>
+  <p class="intro">The assistant can explain a trial's rules in plain words, look for newer trials, and send or cancel for you. It works from your results, not your answers, so please answer health questions on your sheet and not in the chat.</p>
+  <p id="assistant-status" role="status">Connecting the assistant… If this message stays, the assistant could not load. You can still use the page directly.</p>
+  <div id="agent-app">
+    <div data-ns-slot="header"></div>
+    <div class="assistant-panels">
+      <div data-ns-slot="chat"></div>
+      <div data-ns-slot="agents"></div>
+    </div>
+    <div data-ns-slot="settings"></div>
+  </div>
+</section>
+
+<section id="limits" aria-labelledby="limits-title">
+  <h2 id="limits-title">What to know before you use it</h2>
+  <div id="facts" class="facts">
+    <p>The trials are real. The two study sites that receive messages, <a href="http://localhost:8091/" data-site="bayview">Bayview</a> and <a href="http://localhost:8092/" data-site="fernhill">Fernhill</a>, are demos we run. No real study site accepts agent messages yet. For a real trial, Qualify writes an email that you send yourself.</p>
+    <p>A likely match still tells the site something: the trial is about a condition, so they can guess you have it. Two sites could also notice that the same passkey signed both permissions.</p>
+    <p>A passkey shows that a person approved the agent. It does not show who they are or that their answers are true.</p>
+    <p>An AI model turned each trial's rules into questions ahead of time. No doctor has reviewed them. Fixed code, not a model, compares your answers. The replay uses a real trial and its real posting date, with a made-up patient and a made-up hour.</p>
+    <p>If you use the assistant, what you type goes to the AI provider you choose. It can see your results on this page, but not your answers.</p>
+  </div>
+</section>
+</main>
+<footer><p>Not medical advice. Trial data from <a href="https://clinicaltrials.gov/">ClinicalTrials.gov</a>.</p></footer>
+<p id="notice" class="visually-hidden" role="status"></p>
+</body>
+</html>
